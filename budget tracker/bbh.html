@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Finance Tracker</title>
+    <style src="bb.css"></style>
+  </head>
+  <body>
+    <h1>Finance Tracker</h1>
+
+    <!-- Balance Section -->
+
+    <div id="balance-container">
+      <h2 id="balance">Balance: N1000</h2>
+      <p id="income">Income: N200</p>
+      <p id="expenses">Expenses: N500</p>
+    </div>
+
+    <!-- Form Section -->
+
+    <form id="transaction-form">
+      <input type="text" id="description" placeholder="Enter description" />
+      <input type="number" id="amount" placeholder="Enter amount" />
+      <button type="submit">Add Transaction</button>
+    </form>
+
+    <ul id="transaction-list"></ul>
+    <script src="bbj.js" defer></script>
+  </body>
+</html>
